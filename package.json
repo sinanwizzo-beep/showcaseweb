@@ -1,0 +1,14 @@
+{
+  "name": "product-showcase-pro",
+  "version": "1.0.0",
+  "description": "Full Stack Product Showcase CMS Pro",
+  "scripts": {
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "dev": "npx concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.1"
+  }
+}

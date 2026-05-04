@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1777548843455,
+    "name": "NIKE SHOES",
+    "shortDescription": "Nick's Boots makes rugged, handcrafted leather boots built for durability, comfort, and long-term wear",
+    "fullDescription": "Nick's Boots is a heritage American bootmaker specializing in high-quality, handmade leather footwear. Each pair is crafted using thick, full-grain leather and time-tested construction methods like stitchdown or Goodyear welt, ensuring exceptional durability and the ability to be resoled for years of use.\r\n\r\nWhat sets Nick’s apart is its focus on craftsmanship over mass production. Each boot goes through a detailed, labor-intensive process, resulting in footwear that not only performs well but also develops a rich patina and character with age. These boots are often considered an investment due to their longevity, repairability, and timeless design.",
+    "category": "Accessories",
+    "images": [
+      "/uploads/images/1777548843368-207187513.jpg",
+      "/uploads/images/1777549714987-901683527.jpg",
+      "/uploads/images/1777550153427-209168228.jpg"
+    ],
+    "video": "/uploads/videos/1777550329114-509900407.mp4",
+    "videoUrl": "https://youtu.be/1VNQB0SYLII?si=qz5WPAtRfhLDAaiz",
+    "features": [],
+    "featured": true,
+    "createdAt": "2026-04-30",
+    "updatedAt": "2026-05-01",
+    "videoUrls": []
+  },
+  {
+    "id": 1777613460447,
+    "name": "HEADPHONE",
+    "shortDescription": "High-quality headphones designed for clear sound, deep bass, and all-day comfort. Perfect for music, calls, and entertainment on the go.",
+    "fullDescription": "Experience immersive audio with these premium headphones, engineered to deliver crystal-clear sound and powerful bass across all frequencies. Whether you're listening to music, watching movies, or taking calls, they provide a rich and balanced audio experience. The ergonomic design ensures maximum comfort during extended use, with soft ear cushions and an adjustable headband for a perfect fit.\r\nEquipped with advanced noise isolation (or noise cancellation, if applicable), these headphones help you stay focused by minimizing background distractions. The durable build and sleek design make them both stylish and long-lasting. Compatible with a wide range of devices, they are ideal for everyday use—whether at home, in the office, or on the move.\r\nWith features like (optional: wireless connectivity, long battery life, built-in microphone, touch controls), these headphones offer convenience and performance in one complete package.",
+    "category": "Electronics",
+    "images": [
+      "/uploads/images/1777613460338-480864744.jpg",
+      "/uploads/images/1777613460414-200237352.jpg",
+      "/uploads/images/1777613460429-388072988.jpg"
+    ],
+    "video": "",
+    "videoUrl": "",
+    "features": [],
+    "featured": true,
+    "createdAt": "2026-05-01",
+    "videoUrls": [
+      "https://youtu.be/UbdaKlYX2JU?si=HEL-5aU52aDLKCcl",
+      "https://youtu.be/CKmkgzeNKZw?si=JmeD-cgaGs6YnjRA",
+      "https://youtu.be/rdQAyJvW8lQ?si=M6e2NFtbERpyIZa8",
+      "https://youtu.be/7k1DxGDnT_I?si=lByDagVb_9oAZfP3",
+      "https://youtu.be/dhXCBR2Brkk?si=EOR4s-59mNCOWCbj"
+    ],
+    "updatedAt": "2026-05-01"
+  }
+]
